@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Osh Markazi Premium</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+<!-- NAVBAR -->
+<header class="fixed w-full bg-white shadow z-50">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <h1 class="text-2xl font-bold">Osh Markazi</h1>
+    <nav class="hidden md:flex gap-6 font-medium">
+      <a href="#about">Biz haqimizda</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Galereya</a>
+      <a href="#contact">Aloqa</a>
+    </nav>
+    <a href="#order" class="bg-yellow-500 px-5 py-2 rounded-xl font-semibold">Buyurtma</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="h-screen bg-[url('https://images.unsplash.com/photo-1604908176997-125f25cc6f3d')] bg-cover bg-center flex items-center justify-center">
+  <div class="bg-black/60 text-white p-10 rounded-2xl text-center max-w-xl">
+    <h2 class="text-5xl font-bold mb-4">Haqiqiy O‘zbek Osh</h2>
+    <p class="mb-6">Premium darajadagi milliy taomlar</p>
+    <a href="#menu" class="bg-yellow-500 px-6 py-3 rounded-xl">Menyuni ko‘rish</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-20 max-w-6xl mx-auto px-6 text-center">
+  <h2 class="text-4xl font-bold mb-6">Biz haqimizda</h2>
+  <p class="text-lg text-gray-600">Bizning Osh Markazi – bu an'anaviy retseptlar va zamonaviy xizmat uyg‘unligi. Har bir taom sevgi bilan tayyorlanadi.</p>
+</section>
+
+<!-- MENU -->
+<section id="menu" class="py-20 bg-white">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-4xl font-bold text-center mb-12">Premium Menu</h2>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-gray-100 p-6 rounded-2xl shadow hover:scale-105 transition">
+        <h3 class="text-xl font-bold">Osh (Palov)</h3>
+        <p class="text-gray-600">An'anaviy go'shtli osh</p>
+        <p class="mt-2 font-bold">35,000 so'm</p>
+      </div>
+      <div class="bg-gray-100 p-6 rounded-2xl shadow hover:scale-105 transition">
+        <h3 class="text-xl font-bold">Shashlik</h3>
+        <p class="text-gray-600">Ko'mirda pishirilgan</p>
+        <p class="mt-2 font-bold">25,000 so'm</p>
+      </div>
+      <div class="bg-gray-100 p-6 rounded-2xl shadow hover:scale-105 transition">
+        <h3 class="text-xl font-bold">Lag'mon</h3>
+        <p class="text-gray-600">Qo'lda cho'zilgan</p>
+        <p class="mt-2 font-bold">30,000 so'm</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="py-20">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-4xl font-bold text-center mb-12">Galereya</h2>
+    <div class="grid md:grid-cols-3 gap-4">
+      <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d" class="rounded-2xl"/>
+      <img src="https://images.unsplash.com/photo-1553621042-f6e147245754" class="rounded-2xl"/>
+      <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c" class="rounded-2xl"/>
+    </div>
+  </div>
+</section>
+
+<!-- ORDER CTA -->
+<section id="order" class="py-20 bg-yellow-500 text-center text-white">
+  <h2 class="text-4xl font-bold mb-4">Hozir buyurtma bering</h2>
+  <p class="mb-6">Eng tez yetkazib berish xizmati</p>
+  <a href="#" class="bg-black px-6 py-3 rounded-xl">Telegram orqali buyurtma</a>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-20 text-center">
+  <h2 class="text-4xl font-bold mb-6">Aloqa</h2>
+  <p>📍 Toshkent shahri</p>
+  <p>📞 +998 90 123 45 67</p>
+  <div class="mt-6">
+    <iframe class="w-full h-64 rounded-2xl" src="https://maps.google.com/maps?q=Tashkent&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-black text-white text-center py-6">
+  <p>© 2026 Osh Markazi Premium</p>
+</footer>
+
+</body>
+</html>
